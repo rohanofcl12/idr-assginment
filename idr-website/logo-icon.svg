@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <!-- Icon-only version: Cube representing structure, risk, and resilience -->
+  <defs>
+    <linearGradient id="cubeGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FF6B00;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#E58A00;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- 3D isometric cube -->
+  <g transform="translate(15, 15)">
+    <!-- Top face -->
+    <polygon points="35,0 65,0 80,20 50,20" fill="url(#cubeGradient)" />
+    <!-- Right face -->
+    <polygon points="65,0 80,20 80,50 50,50" fill="#E58A00" />
+    <!-- Left face -->
+    <polygon points="35,0 50,20 50,50 20,50" fill="#CC5500" />
+  </g>
+</svg>
